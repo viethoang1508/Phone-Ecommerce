@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: auth-service
+
+keycloak:
+  auth-server-url: http://localhost:8180
+  realm: phone_ecommerce
+  resource: backend
+  credentials:
+    secret: 'c3LKN8z4uaL2Lo0r8ovhCESQAEF44ldK'
+eureka:
+  instance:
+    prefer-ip-address: true
+    instance-id: ${spring.application.name}:${server.port}
+
+server:
+  port: 8080
